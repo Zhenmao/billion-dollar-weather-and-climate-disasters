@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Billion-Dollar Weather and Climate Disasters</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <article>
+        <div class="content">
+          <h1>
+            United States Billion-Dollar Weather and Climate Disaster Events
+          </h1>
+        </div>
+
+        <div class="content sticky">
+          <div class="legends">
+            <div class="legend">
+              <div class="legend__title">Event Type</div>
+              <div id="colorLegend"></div>
+            </div>
+            <div class="legend">
+              <div class="legend__title">Number of Events</div>
+              <div id="sizeLegend"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="vis"></div>
+
+        <div class="content">
+          <p>
+            This is a remake of Nicolas Rapp Design Studio's
+            <a
+              href="https://nicolasrapp.com/studio/portfolio/storm-warnings/"
+              target="_blank"
+              >Storm Warnings</a
+            >
+            with updated data.
+          </p>
+          <p>
+            Data source: NOAA National Centers for Environmental Information
+            (NCEI) U.S. Billion-Dollar Weather and Climate Disasters (2025).
+            <a href="https://www.ncei.noaa.gov/access/billions/" target="_blank"
+              >https://www.ncei.noaa.gov/access/billions/</a
+            >, DOI:
+            <a href="https://www.doi.org/10.25921/stkw-7w73" target="_blank"
+              >10.25921/stkw-7w73</a
+            >.
+          </p>
+        </div>
+      </article>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
